@@ -1,20 +1,20 @@
 {
-  "name": "my_timer_daniel",
-  "package": "my-timer-daniel",
-  "version": "1.0.0",
-  "title": "مكتبة my_timer_daniel — مكتبة my_timer للغة APL للغة APL",
-  "description": "مكتبة my_timer للغة APL. كلمات عربية للغة APL تلف حزمة my_timer.",
-  "entry": "my_timer_daniel_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "my-timer-daniel"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "my_timer_daniel"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-my_timer_daniel"
+ "name": "my_timer_daniel",
+ "package": "my-timer-daniel",
+ "version": "1.0.0",
+ "title": "مكتبة my_timer_daniel للغة APL",
+ "description": "مكتبة my_timer للغة APL. كلمات عربية للغة APL تلف حزمة my_timer.",
+ "entry": "my_timer_daniel_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "my-timer-daniel"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "my_timer_daniel"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-my_timer_daniel"
 }
